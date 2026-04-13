@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aqua-stuff",
+  "main": "@tanstack/react-start/server-entry",
+  "compatibility_date": "2026-04-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aqua-stuff",
+      "database_id": "be715711-03af-428d-8193-6f6beb01d3bc",
+    }
+  ]
+}

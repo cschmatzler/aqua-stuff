@@ -1,0 +1,2 @@
+ALTER TABLE readings
+ADD COLUMN phosphate_ppm REAL NOT NULL DEFAULT 0;
